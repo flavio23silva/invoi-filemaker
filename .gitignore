@@ -1,0 +1,16 @@
+# Windows
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Python
+venv/
+__pycache__/
+
+# FileMaker export
+temp/
+cache/
